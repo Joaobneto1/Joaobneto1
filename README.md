@@ -217,6 +217,22 @@ I lead the company's engineering efforts, overseeing technical architecture, pro
     style="padding-right: 10px;" 
     src="https://github.com/tandpfun/skill-icons/blob/main/icons/NestJS-Dark.svg"
 />
+<img 
+    align="left" 
+    alt="NestJs" 
+    title="NestJs"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://github.com/tandpfun/skill-icons/blob/main/icons/Swift.svg"
+/>
+<img 
+    align="left" 
+    alt="NestJs" 
+    title="NestJs"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://github.com/tandpfun/skill-icons/blob/main/icons/Yarn-Dark.svg"
+/>
 <br/>
 <br/>
 
